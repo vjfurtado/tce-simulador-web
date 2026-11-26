@@ -1,5 +1,5 @@
 :HL["/tce-simulador-web/_next/static/media/8edf6d3506a17285-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/tce-simulador-web/_next/static/css/e0dfaaf125e7af15.css","style"]
-:HL["/tce-simulador-web/_next/static/css/3632504065034ade.css","style"]
+:HL["/tce-simulador-web/_next/static/css/07fd0ace585eda15.css","style"]
 :HL["/tce-simulador-web/_next/static/css/92bdba26d5f632d4.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"creditos","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"lE8pnnTGv2sCtx_W3aRwl"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"creditos","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"KKoQGAo1cDhgwAAStItNv"}
